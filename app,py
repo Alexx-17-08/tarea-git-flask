@@ -3,8 +3,12 @@ from flask import Flask
 app = Flask(__name__)
 
 @app.route('/')
-def inicio():
-    return '<h1>Página Principal</h1>'
+def home():
+    return """
+    <h1>Actividad 011 - Ingenieria de Software</h1>
+    <p>Este proyecto demuestra el control de versiones utilizando Git, Git CLI y la plataforma GitHub, 
+    integrado con una aplicacion web desarrollada en el framework Flask.</p>
+    """
 
 if __name__ == '__main__':
     app.run(debug=True)
